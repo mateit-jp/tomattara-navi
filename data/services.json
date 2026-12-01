@@ -24,8 +24,8 @@
     ],
     "official_x": {
       "handle": "mufgbk_official",
-      "note": "キャンペーン用",
-      "source_url": null
+      "note": "商品・サービスのお知らせなど",
+      "source_url": "https://www.bk.mufg.jp/sns/index.html"
     },
     "phone_desk": "listed",
     "official_alternatives": [
@@ -44,7 +44,7 @@
       {
         "label": "ダイレクト照会",
         "detail": null,
-        "url": "https://www.bk.mufg.jp/faq/index.html",
+        "url": "https://direct.bk.mufg.jp/info_news/index.html",
         "phones": [
           {
             "number": "0120-860-777",
@@ -161,7 +161,7 @@
   {
     "id": "mizuho",
     "name": "みずほ銀行",
-    "operator": "unverified",
+    "operator": "株式会社みずほ銀行",
     "category": "bank",
     "mostly_unverified": false,
     "official_domains": [
@@ -194,7 +194,7 @@
             "note": null
           }
         ],
-        "hours": "9-17"
+        "hours": "毎日9:00〜17:00（1月1日〜2日を除く）"
       },
       {
         "label": "ATM・窓口",
@@ -424,7 +424,7 @@
             "note": null
           }
         ],
-        "hours": "平日9-19・土日9-17"
+        "hours": "平日9:00〜19:00・土日休日9:00〜17:00（1月1日〜3日・5月3日〜5日を除く）"
       },
       {
         "label": "カードを紛失したとき",
@@ -968,7 +968,7 @@
     "official_x": {
       "handle": "yupack_official",
       "note": null,
-      "source_url": null
+      "source_url": "https://www.post.japanpost.jp/social-media/"
     },
     "phone_desk": "listed",
     "official_alternatives": [
@@ -1192,7 +1192,7 @@
   {
     "id": "demaecan",
     "name": "出前館",
-    "operator": "unverified",
+    "operator": "株式会社出前館",
     "category": "shopping",
     "mostly_unverified": false,
     "official_domains": [
@@ -1475,7 +1475,7 @@
   {
     "id": "softbank",
     "name": "ソフトバンク",
-    "operator": "unverified",
+    "operator": "ソフトバンク株式会社",
     "category": "mobile",
     "mostly_unverified": false,
     "official_domains": [
@@ -1683,7 +1683,7 @@
   {
     "id": "tenkijp",
     "name": "tenki.jp",
-    "operator": "unverified",
+    "operator": "一般財団法人日本気象協会・株式会社ALiNKインターネット",
     "category": "info",
     "mostly_unverified": false,
     "official_domains": [
@@ -1734,7 +1734,7 @@
   {
     "id": "weathernews",
     "name": "ウェザーニュース",
-    "operator": "unverified",
+    "operator": "株式会社ウェザーニューズ",
     "category": "info",
     "mostly_unverified": false,
     "official_domains": [
@@ -1784,7 +1784,7 @@
   {
     "id": "mynaportal",
     "name": "マイナポータル",
-    "operator": "unverified",
+    "operator": "デジタル庁",
     "category": "gov",
     "mostly_unverified": false,
     "official_domains": [
@@ -1882,7 +1882,7 @@
     "official_x": {
       "handle": "NTA_Japan",
       "note": "国税庁",
-      "source_url": null
+      "source_url": "https://www.nta.go.jp/"
     },
     "phone_desk": "listed",
     "official_alternatives": [
@@ -1955,7 +1955,7 @@
     "official_x": {
       "handle": "comic_cmoa",
       "note": null,
-      "source_url": null
+      "source_url": "https://www.nttsolmare.com/about/"
     },
     "phone_desk": "none",
     "official_alternatives": [],
