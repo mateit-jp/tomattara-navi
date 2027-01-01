@@ -402,7 +402,7 @@
     "official_notices": [
       {
         "url": "https://www.jp-bank.japanpost.jp/news/2026/news_2026.html",
-        "label": "2026年のお知らせ",
+        "label": "2026年度のお知らせ",
         "verified": true,
         "note": null
       }
@@ -410,7 +410,7 @@
     "official_x": {
       "handle": "jpbank_official",
       "note": null,
-      "source_url": null
+      "source_url": "https://www.jp-bank.japanpost.jp/policy/social/pcy_scl_account.html"
     },
     "phone_desk": "listed",
     "official_alternatives": [
@@ -424,7 +424,7 @@
             "note": null
           }
         ],
-        "hours": "平日9:00〜19:00・土日休日9:00〜17:00（1月1日〜3日・5月3日〜5日を除く）"
+        "hours": "平日9:00〜19:00・土日休日と12月31日9:00〜17:00（1月1日〜3日・5月3日〜5日を除く）"
       },
       {
         "label": "カードを紛失したとき",
@@ -536,7 +536,7 @@
   {
     "id": "ana",
     "name": "ANA（全日空）",
-    "operator": "unverified",
+    "operator": "全日本空輸株式会社",
     "category": "travel",
     "mostly_unverified": false,
     "official_domains": [
@@ -798,7 +798,7 @@
   {
     "id": "yamato",
     "name": "ヤマト運輸",
-    "operator": "unverified",
+    "operator": "ヤマト運輸株式会社",
     "category": "delivery",
     "mostly_unverified": false,
     "official_domains": [
@@ -1199,7 +1199,12 @@
       "demae-can.com",
       "demae-can.co.jp"
     ],
-    "official_top": "unverified",
+    "official_top": {
+      "url": "https://demae-can.com/",
+      "label": null,
+      "verified": false,
+      "note": "運営会社の公式サイトからのリンクで確認。確認のときにページは開けなかった（502）"
+    },
     "official_notices": [
       {
         "url": "https://corporate.demae-can.co.jp/pr/info/",
@@ -1252,9 +1257,15 @@
     "category": "shopping",
     "mostly_unverified": false,
     "official_domains": [
-      "uber.com"
+      "uber.com",
+      "ubereats.com"
     ],
-    "official_top": "unverified",
+    "official_top": {
+      "url": "https://www.ubereats.com/",
+      "label": null,
+      "verified": false,
+      "note": "Uber の公式サイト（uber.com）からのリンクで確認。ページは開けなかった"
+    },
     "official_notices": "unverified",
     "official_x": {
       "handle": "uber",
@@ -1296,7 +1307,7 @@
   {
     "id": "docomo",
     "name": "ドコモ",
-    "operator": "unverified",
+    "operator": "株式会社NTTドコモ",
     "category": "mobile",
     "mostly_unverified": false,
     "official_domains": [
@@ -1319,7 +1330,7 @@
     "official_x": {
       "handle": "docomo",
       "note": null,
-      "source_url": null
+      "source_url": "https://www.docomo.ne.jp/utility/personal_data/social_media/"
     },
     "phone_desk": "listed",
     "official_alternatives": [
@@ -1337,7 +1348,7 @@
             "note": "一般の電話から"
           }
         ],
-        "hours": "unverified"
+        "hours": "9:00〜20:00（年中無休。利用料金の確認は24時間）"
       },
       {
         "label": "故障の問い合わせ",
@@ -1349,7 +1360,7 @@
             "note": null
           }
         ],
-        "hours": "unverified"
+        "hours": "24時間（年中無休）"
       },
       {
         "label": "ドコモショップ",
@@ -1498,7 +1509,7 @@
     "official_x": {
       "handle": "SoftBank",
       "note": null,
-      "source_url": null
+      "source_url": "https://www.softbank.jp/corp/socialmedia/"
     },
     "phone_desk": "listed",
     "official_alternatives": [
@@ -1516,7 +1527,7 @@
             "note": null
           }
         ],
-        "hours": "unverified"
+        "hours": "オペレーター対応 10:00〜19:00（年中無休）"
       },
       {
         "label": "ソフトバンクショップ",
@@ -1822,7 +1833,7 @@
             "note": null
           }
         ],
-        "hours": "平日9:30-20・土日祝9:30-17:30"
+        "hours": "平日9:30〜20:00・土日祝と年末年始（12月29日〜1月3日）9:30〜17:30"
       },
       {
         "label": "市区町村の窓口",
@@ -1900,7 +1911,7 @@
             "note": null
           }
         ],
-        "hours": "平日9-17"
+        "hours": "平日9:00〜17:00（祝日・12月29日〜1月3日を除く）"
       },
       {
         "label": "紙の申告書を税務署へ出す",
@@ -1946,8 +1957,14 @@
     },
     "official_notices": [
       {
-        "url": "https://www.nttsolmare.com/press/2026/1021.html",
-        "label": "運営会社のお知らせ（第4報）",
+        "url": "https://www.cmoa.jp/information/",
+        "label": "サイトからのお知らせ",
+        "verified": true,
+        "note": null
+      },
+      {
+        "url": "https://www.nttsolmare.com/press/",
+        "label": "運営会社のニュースリリース",
         "verified": true,
         "note": null
       }
@@ -1983,7 +2000,7 @@
   {
     "id": "niconico",
     "name": "ニコニコ",
-    "operator": "unverified",
+    "operator": "株式会社ドワンゴ",
     "category": "media",
     "mostly_unverified": false,
     "official_domains": [
